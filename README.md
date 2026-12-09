@@ -118,7 +118,7 @@ This repository tracks the end-to-end business performance dashboard and KPI rep
 
 
 
-> The global Business Intelligence, KPI dashboarding, and financial reporting software market exceeds **$35 billion** annually and is growing rapidly as SMEs, accounting practices, and enterprise teams automate management reporting. Accounting-integrated reporting platforms—such as **Syft Analytics** (acquired by Xero), **Fathom**, **Spotlight Reporting**, **Jirav**, and **Datarails**—dominate financial KPI scorecards and multi-entity board packs, while **Power BI**, **Databox**, **Klipfolio**, and **Geckoboard** anchor cross-departmental KPI monitoring, and **Metabase**, **Apache Superset**, **Grafana**, and **Tremor** lead open-source dashboarding.
+> The global Business Intelligence, KPI dashboarding, and financial reporting software market exceeds **$35 billion** annually and is growing rapidly as SMEs, accounting practices, and enterprise teams automate management reporting. The sector is **moderately fragmented** rather than winner-take-all: **Microsoft Power BI** holds a dominant share in enterprise BI, while accounting-integrated reporting platforms (**Syft Analytics**, **Fathom**, **Spotlight Reporting**, **Jirav**, **Datarails**), live TV wallboard suites (**Databox**, **Klipfolio**, **Geckoboard**), and open-source tools (**Metabase**, **Apache Superset**, **Grafana**, **Tremor**) each command distinct, thriving niches.
 
 
 
