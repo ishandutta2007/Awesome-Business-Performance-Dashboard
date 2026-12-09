@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Awesome Business Performance Dashboard — Financial KPI Reporting, Executive Wallboards & Open-Source BI Suites" width="100%" />
+
+</div>
+
 # Awesome-Business-Performance-Dashboard
 
 ## Top Business Performance Dashboard & KPI Reporting Ecosystem
@@ -151,3 +157,58 @@ Below is a detailed comparison of commercial SaaS platforms for Business Perform
 | **[Jirav](https://jirav.com)** | **~$100M+ Valuation** ($33M+ raised, Series B) | ⚙️ All-in-one FP&A, driver-based forecasting, and executive KPI dashboarding platform built for growing SMBs, startups, and fractional CFO practices. | QuickBooks Online, Xero, NetSuite, Gusto, Rippling, Stripe, Salesforce | **Custom / Tiered pricing** (Starts **~$10,000–$15,000/year** for Starter; scales by entity/seats) | **14-day free trial** with pre-built executive KPI & financial dashboard templates |
 
 | **[Spotlight Reporting](https://spotlightreporting.com)** | **Bootstrapped / Profitable** (Leading ANZ/UK advisory reporting & dashboard SaaS) | 🔦 Multi-entity financial reporting, KPI dashboards, and three-way forecasting suite built for virtual CFOs, accountants, and franchise/multi-site businesses. | Xero, QuickBooks Online, Sage, MYOB, WorkflowMax, Google Analytics, Excel | **~$99/month** (1 organization); tiered multi-organization bundles for accounting firms | **28-day free trial** with full access to Spotlight Reporting, Dashboard & Forecasting |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Self-hosted business intelligence (BI), SQL dashboarding, internal app builders, executive metric wallboards, and open-source charting libraries for sovereign KPI tracking.
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+> Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.
+
+| Project | GitHub Stars | Category | Core Capabilities & Stack |
+|:---|:---|:---|:---|
+| **[Grafana](https://github.com/grafana/grafana)** | [![GitHub Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | 📊 Observability & Executive BI | Real-time KPI wallboards, SQL/Prometheus/PostgreSQL/Snowflake plugins, alerting, and TV-ready dashboards. |
+| **[Apache Superset](https://github.com/apache/superset)** | [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | 📈 Enterprise Open-Source BI | Modern data exploration and visualization platform with SQL Lab, 40+ chart types, and RBAC. |
+| **[Apache ECharts](https://github.com/apache/echarts)** | [![GitHub Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers) | 📉 Interactive Charting Library | Powerful TypeScript/JavaScript visualization library for financial charts, gauges, and KPI scorecards. |
+| **[Metabase](https://github.com/metabase/metabase)** | [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) | 🔎 Self-Service BI & SQL | No-code/SQL business intelligence with scheduled Slack/email KPI digests and embedded analytics. |
+| **[Streamlit](https://github.com/streamlit/streamlit)** | [![GitHub Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers) | 🐍 Python Data Apps | Rapidly build interactive financial models, executive KPI dashboards, and internal tools in pure Python. |
+| **[Appsmith](https://github.com/appsmithorg/appsmith)** | [![GitHub Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers) | 🧩 Low-Code Internal Dashboards | Drag-and-drop internal dashboard builder connecting to PostgreSQL, Stripe, HubSpot, and REST/GraphQL APIs. |
+| **[ToolJet](https://github.com/ToolJet/ToolJet)** | [![GitHub Stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers) | 🛠️ Low-Code BI & Ops Apps | Open-source low-code framework for building custom KPI consoles, admin panels, and workflow dashboards. |
+| **[Redash](https://github.com/getredash/redash)** | [![GitHub Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers) | 🗄️ SQL Query & Dashboarding | Lightweight SQL-first dashboarding tool for querying data warehouses and sharing live KPI visualizations. |
+| **[Recharts](https://github.com/recharts/recharts)** | [![GitHub Stars](https://img.shields.io/github/stars/recharts/recharts?style=social&color=white)](https://github.com/recharts/recharts/stargazers) | ⚛️ React Charting Library | Composable React chart library built on D3 for custom SaaS analytics and executive scorecards. |
+| **[Budibase](https://github.com/Budibase/budibase)** | [![GitHub Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers) | 🧱 Internal Tool & KPI Builder | Self-hosted low-code platform for building business performance portals, forms, and automated reports. |
+| **[Plotly Dash](https://github.com/plotly/dash)** | [![GitHub Stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers) | 📊 Analytical Web Apps | Python/R framework for production-grade financial analytics, forecasting, and executive BI apps. |
+| **[Homepage](https://github.com/gethomepage/homepage)** | [![GitHub Stars](https://img.shields.io/github/stars/gethomepage/homepage?style=social&color=white)](https://github.com/gethomepage/homepage/stargazers) | 🖥️ Service & Metric Wallboard | Fast, customizable YAML-configured dashboard with 100+ service widgets for ops and team wallboards. |
+| **[DataEase](https://github.com/dataease/dataease)** | [![GitHub Stars](https://img.shields.io/github/stars/dataease/dataease?style=social&color=white)](https://github.com/dataease/dataease/stargazers) | 🎨 Drag-and-Drop BI | Open-source visual BI tool supporting multi-source data blending and large-screen executive displays. |
+| **[Tremor](https://github.com/tremorlabs/tremor)** | [![GitHub Stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers) | ⚡ React Dashboard UI | Tailwind CSS + React components purpose-built for KPI cards, area charts, and executive dashboards. |
+| **[Glance](https://github.com/glanceapp/glance)** | [![GitHub Stars](https://img.shields.io/github/stars/glanceapp/glance?style=social&color=white)](https://github.com/glanceapp/glance/stargazers) | 📡 Lightweight Feed & KPI Board | Self-hosted, fast-loading dashboard aggregating metrics, RSS feeds, and custom API widgets. |
+| **[Lightdash](https://github.com/lightdash/lightdash)** | [![GitHub Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers) | 📐 dbt-Native BI | Open-source Looker alternative that turns dbt models and metrics into self-serve KPI dashboards. |
+| **[Evidence](https://github.com/evidence-dev/evidence)** | [![GitHub Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers) | 📝 BI as Code (Markdown + SQL) | Build fast, version-controlled business performance reports and executive data apps using Markdown and SQL. |
+| **[Rill Data](https://github.com/rilldata/rill)** | [![GitHub Stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers) | 🚀 Operational BI & DuckDB | Sub-second operational BI dashboards powered by DuckDB and ClickHouse for real-time KPI slicing. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Performance-Dashboard&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Business-Performance-Dashboard&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated directory of **Business Performance Dashboards**, **Financial KPI Reporting**, and **Open-Source BI** tools helpful, please consider giving the repository a ⭐ star!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add a new SaaS platform, open-source BI tool, or KPI reporting standard.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, valuations, and GitHub star counts are compiled from public sources for informational purposes and may change over time. Always verify current plans directly with each vendor.
