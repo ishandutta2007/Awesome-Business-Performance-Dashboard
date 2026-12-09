@@ -14,7 +14,7 @@
 
 
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Aeesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 [![Awesome](https://awesome.re)](https://github.com)
 
@@ -26,7 +26,7 @@
 
 [![License: MIT](https://shields.io)](LICENSE)
 
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 
 
@@ -193,13 +193,18 @@ Self-hosted business intelligence (BI), SQL dashboarding, internal app builders,
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Performance-Dashboard&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Business-Performance-Dashboard&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Performance-Dashboard&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-Performance-Dashboard&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated directory of **Business Performance Dashboards**, **Financial KPI Reporting**, and **Open-Source BI** tools helpful, please consider giving the repository a ⭐ star!
+Thank you for exploring **Awesome Business Performance Dashboard**! 🙏 If you find this curated directory helpful, please consider:
+
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing your favorite KPI or BI tools
+- 📢 **Sharing** it with your team, founders, or finance & data community
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
